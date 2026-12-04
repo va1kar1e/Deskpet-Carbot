@@ -35,4 +35,4 @@ The ready-built [`deskpets_remote.fap`](flipper/dist/deskpets_remote.fap) is inc
 
 ## Publishing and rights
 
-The original APK, historical `Sourcecode/`, extracted WAVs, car image, Android APK, and other Flipper build files are ignored by Git. The compiled Flipper FAP, new app icon source, and generated mipmaps are included. The original 1.83 source says it is GPLv3; this repository does not include or relicense that source. Before publishing publicly, the owner should choose a license for the new code and confirm they can publish the captured IR data and the new icon. No license is granted for the original game's artwork or audio.
+The original APK, historical `Sourcecode/`, extracted WAVs, car image, Android APK, and other Flipper build files are ignored by Git. The compiled Flipper FAP, new app icon source, and generated mipmaps are included. The new code in this repository is under the [MIT license](LICENSE). The original 1.83 source says it is GPLv3; this repository does not include or relicense that source. No license is granted here for the original game's artwork or audio.
