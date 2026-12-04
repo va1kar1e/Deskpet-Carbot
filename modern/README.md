@@ -1,6 +1,6 @@
 # Pet Remote
 
-แอป Android แบบออฟไลน์สำหรับควบคุม Desk Pets **Carbot** ผ่านดองเกิลเสียงที่เสียบกับโทรศัพท์ โปรเจกต์นี้สร้างใหม่จากการตรวจ APK `DeskPets2014_1.91_apkcombo.com.apk` และซอร์สรุ่น 1.83 ที่ผู้ใช้ให้มา โดยใช้ application ID ใหม่ `com.example.petremote` จึงติดตั้งแยกจากแอปเดิมได้
+แอป Android แบบออฟไลน์สำหรับควบคุม Desk Pets **Carbot** ผ่านดองเกิลเสียงที่เสียบกับโทรศัพท์ โปรเจกต์นี้สร้างใหม่จากการตรวจ APK `DeskPets2014_1.91_apkcombo.com.apk` และซอร์สรุ่น 1.83 ที่ผู้ใช้ให้มา โดยใช้ application ID `com.siwanonts.carbot` จึงติดตั้งแยกจากแอปเดิมได้
 
 ## สิ่งที่ทำได้
 

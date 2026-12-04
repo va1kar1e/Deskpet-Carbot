@@ -13,10 +13,10 @@ tasks.register('checkCarbotAssets') {
 tasks.named('preBuild') { dependsOn('checkCarbotAssets') }
 
 android {
-    namespace 'com.example.petremote'
+    namespace 'com.siwanonts.carbot'
     compileSdk 36
     defaultConfig {
-        applicationId 'com.example.petremote'
+        applicationId 'com.siwanonts.carbot'
         minSdk 23
         targetSdk 35
         versionCode 4
