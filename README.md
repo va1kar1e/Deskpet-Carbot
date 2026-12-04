@@ -31,8 +31,8 @@ python3 tools/compile_capture.py
 ufbt
 ```
 
-Copy the resulting `dist/deskpets_remote.fap` to `SD Card/apps/Infrared/` on the Flipper. See the [Flipper instructions](flipper/README.md) for controls and the separate Saved Remotes `.ir` file.
+The ready-built [`deskpets_remote.fap`](flipper/dist/deskpets_remote.fap) is included. Copy it to `SD Card/apps/Infrared/` on the Flipper. See the [Flipper instructions](flipper/README.md) for controls and the separate Saved Remotes `.ir` file. Rebuild the FAP if your firmware uses a different SDK API.
 
 ## Publishing and rights
 
-The original APK, historical `Sourcecode/`, extracted WAVs, car image, and compiled packages are ignored by Git. The new app icon source and generated mipmaps are included. The original 1.83 source says it is GPLv3; this repository does not include or relicense that source. Before publishing publicly, the owner should choose a license for the new code and confirm they can publish the captured IR data and the new icon. No license is granted for the original game's artwork or audio.
+The original APK, historical `Sourcecode/`, extracted WAVs, car image, Android APK, and other Flipper build files are ignored by Git. The compiled Flipper FAP, new app icon source, and generated mipmaps are included. The original 1.83 source says it is GPLv3; this repository does not include or relicense that source. Before publishing publicly, the owner should choose a license for the new code and confirm they can publish the captured IR data and the new icon. No license is granted for the original game's artwork or audio.

@@ -1,4 +1,5 @@
 .ufbt/
 .fap/
 .sconsign.dblite
-dist/
+dist/*
+!dist/deskpets_remote.fap
