@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' }
+
+tasks.register('checkCarbotAssets') {
+    doLast {
+        def assets = file('src/main/assets')
+        def sounds = fileTree(dir: new File(assets, 'wave'), includes: ['**/*.WAV', '**/*.wav']).files
+        if (!new File(assets, 'catalog.json').isFile() ||
+            !new File(assets, 'art/car.png').isFile() || sounds.size() != 72) {
+            throw new GradleException('Carbot assets missing: place the original APK in the repository root and run python3 modern/tools/extract_assets.py')
+        }
+    }
+}
+tasks.named('preBuild') { dependsOn('checkCarbotAssets') }
+
+android {
+    namespace 'com.example.petremote'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.example.petremote'
+        minSdk 23
+        targetSdk 35
+        versionCode 4
+        versionName '1.3'
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    aaptOptions { noCompress 'wav' }
+}

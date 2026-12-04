@@ -1,0 +1,11 @@
+App(
+    appid="deskpets_remote",
+    name="Carbot Remote",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="deskpets_remote_app",
+    stack_size=4 * 1024,
+    fap_category="Infrared",
+    fap_version="0.1.0",
+    fap_description="IR test remote for Desk Pets Carbot",
+    fap_author="DeskPets reconstruction",
+)

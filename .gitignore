@@ -1,0 +1,29 @@
+# Local and generated files
+.DS_Store
+.idea/
+.vscode/
+.uv-cache/
+.uv-tools/
+*.iml
+*.log
+__pycache__/
+*.pyc
+
+# Original distribution and historical source are reference material, not this repo
+DeskPets2014_1.91_apkcombo.com.apk
+Sourcecode/
+
+# Android builds and local configuration
+modern/.gradle/
+modern/build/
+modern/app/build/
+modern/local.properties
+modern/app/src/main/assets/wave/
+modern/app/src/main/assets/art/
+modern/app/src/main/assets/catalog.json
+
+# Flipper SDK and builds
+flipper/.ufbt/
+flipper/.fap/
+flipper/.sconsign.dblite
+flipper/dist/
